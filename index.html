@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="icon" href="/favicon.svg" />
+    <title>Gota - control de hidratación</title>
+  </head>
+  <body>
+    <header>
+      <h1>Gota</h1>
+      <p id="fecha"></p>
+    </header>
+
+    <!-- aqui p5.js mete el canvas -->
+    <main id="canvas-container"></main>
+
+    <section id="info">
+      <p id="contador">0 / 8 vasos</p>
+      <p id="mensaje">Agita el móvil o pulsa + para añadir un vaso</p>
+    </section>
+
+    <nav id="botones">
+      <button id="btn-quitar" aria-label="Quitar un vaso">−</button>
+      <button id="btn-anadir" aria-label="Añadir un vaso">+</button>
+      <button id="btn-ajustes" aria-label="Ajustes">⚙</button>
+    </nav>
+
+    <!-- Panel de ajustes (oculto por defecto) -->
+    <div id="panel-ajustes" class="oculto">
+      <h2>Ajustes</h2>
+      <label>
+        Objetivo diario (vasos de 250 ml)
+        <input type="number" id="input-objetivo" min="1" max="20" />
+      </label>
+      <label class="fila">
+        <input type="checkbox" id="check-agitar" />
+        Añadir vaso al agitar el móvil
+      </label>
+      <h3>Últimos días</h3>
+      <ul id="historial"></ul>
+      <button id="btn-cerrar">Guardar y cerrar</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

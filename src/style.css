@@ -1,0 +1,150 @@
+/* Estilos de la app Gota */
+
+:root {
+  --azul-oscuro: #0b2545;
+  --azul: #1d70b8;
+  --azul-claro: #8ecae6;
+  --blanco: #f4f9ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  /* para que no quede debajo de la barra de estado en android */
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+header {
+  text-align: center;
+  padding: 16px 0 4px;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+#fecha {
+  opacity: 0.7;
+  font-size: 0.9rem;
+}
+
+#canvas-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 0;
+}
+
+#info {
+  text-align: center;
+  padding: 8px;
+}
+
+#contador {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+#mensaje {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  min-height: 1.4em;
+}
+
+#botones {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 12px 0 24px;
+}
+
+#botones button {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.8rem;
+  background: var(--azul);
+  color: var(--blanco);
+}
+
+#botones button:active {
+  transform: scale(0.92);
+}
+
+#btn-anadir {
+  width: 80px !important;
+  height: 80px !important;
+  background: var(--azul-claro) !important;
+  color: var(--azul-oscuro) !important;
+}
+
+/* ---- Panel ajustes ---- */
+#panel-ajustes {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 37, 69, 0.97);
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+#panel-ajustes.oculto {
+  display: none;
+}
+
+#panel-ajustes label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#panel-ajustes label.fila {
+  flex-direction: row;
+  align-items: center;
+}
+
+#panel-ajustes input[type="number"] {
+  font-size: 1.2rem;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  width: 100px;
+}
+
+#historial {
+  list-style: none;
+}
+
+#historial li {
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  justify-content: space-between;
+}
+
+#btn-cerrar {
+  margin-top: auto;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1.1rem;
+  background: var(--azul-claro);
+  color: var(--azul-oscuro);
+}

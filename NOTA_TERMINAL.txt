@@ -1,0 +1,10 @@
+PR1 - Gota (Desarrollo de aplicaciones interactivas)
+Arturo Navarrete Jiménez de Cisneros
+
+Terminal utilizado en las pruebas: Google Pixel 11
+Versión de Android: Android 17
+
+Compilación: npm install -> npm run build -> npx cap sync android -> npx cap open android
+(Requiere Node.js 24 o superior para el CLI de Capacitor 9)
+
+Repositorio: https://github.com/arturonavarretejimenez/gota-pr1
